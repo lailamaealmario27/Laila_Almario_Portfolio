@@ -678,44 +678,44 @@ export const CASE_STUDIES = {
 
       /* --------------------------------------------------------- 6. screenshots */
       { id: 'screens', title: 'Screenshots', basis: 'verified', body: [
-        'Nine screens. The one above is the Overview: the navigation groups down the ' +
-        'left, the counters that decide what gets touched first, the single thing to ' +
-        'do first, and the next posts across the brands.',
-        'In the gallery below it — Products, where ERP records become marketing work, ' +
-        'with per-platform prices and promotion remarks; E-commerce alerts, marked ' +
-        'read-only on the screen itself, showing stock and shipping deadlines per ' +
-        'platform; the content calendar and the Content Studio, which are the same ' +
-        'month seen as a plan and as production work, carrying the planned, published ' +
-        'and for-approval states; content analytics, which reports only what was ' +
-        'actually measured; SEO Management, which says on its own banner how old its ' +
-        'data is; the call-script generator; and the lead register.',
-        'These were captured at the end of October, and the interface was rebuilt in ' +
-        'late November — a lighter page ground, the opening screen cut to a fraction ' +
-        'of its former height, a collapsible icon rail, and two rows taken out of ' +
-        'the menu. So they are honest screens of a system that has since moved on, ' +
-        'and the sections added since — the customer inbox, the 3D Showroom, the ' +
-        'briefing page — are described here but not pictured. New captures are the ' +
-        'next job on this case study. I would rather date them than imply they are ' +
-        'current.',
-        'The clearest sign of that gap is on the first screen: its product counter ' +
-        'reads 490, and the catalogue holds 734 today. The counter was right in ' +
-        'October. Rather than quietly swap in a newer number next to an older ' +
-        'picture, both are here with their dates on them — which is the same rule ' +
-        'the dashboard itself follows when its data is stale.',
-        'Two of them are worth looking at for what they refuse to do. The analytics ' +
-        'screen says “2 of 12 posts reported it” above every figure and “no group yet ' +
-        'has enough measurable posts to rank” where a ranking would normally go. The ' +
-        'SEO screen leads with a red banner saying the latest report is missing and ' +
-        'that the figures below are the last real data, not an estimate. Both are ' +
-        'deliberate: a dashboard that fills a gap with a plausible number is worse ' +
-        'than one that admits the gap.',
+        'Eleven screens, captured on 1 December 2026. The one above is the Overview: ' +
+        'the navigation groups down the left, the counters that decide what gets ' +
+        'touched first, the single thing to do first today, and the next posts across ' +
+        'the brands.',
+        'In the gallery below it — E-commerce, where the ERP flags products worth a ' +
+        'campaign and the banner on the screen itself says the feed is read-only; ' +
+        'Social media, where each connected account carries the timestamp of the last ' +
+        'live check that confirmed it; the publishing queue; post analytics, which ' +
+        'reports only what was actually measured; SEO Management, which says on its ' +
+        'own banner how old its data is; the content calendar and the Content Studio, ' +
+        'which are the same month seen as a plan and as production work; the 3D ' +
+        'Showroom; the aesthetic-clinic register; and the lead register.',
+        'Three of them are worth looking at for what they refuse to do. The social ' +
+        'screen shows an account marked connected only beside the time it was last ' +
+        'read back from the platform, which is the promise this case study makes about ' +
+        'never trusting a stored token. The SEO screen leads with a banner saying the ' +
+        'traffic export is out of date, that the figures below are the last real data ' +
+        'and that nothing has been estimated to fill the gap. The clinic register ' +
+        'prints “catalogue check did not pass” on its own overview rather than tidying ' +
+        'the failure out of sight, and states plainly which gauges it could not ' +
+        'confirm. A dashboard that fills a gap with a plausible number is worse than ' +
+        'one that admits the gap.',
         'Every screenshot is redacted so that no customer or lead record, private ' +
         'report, cost, margin, revenue figure, account identifier or team ' +
         'member’s name is readable. On the lead register that means the names, ' +
         'companies and contact details are destroyed and only the structure remains ' +
-        '— how many leads, at what tier, in what follow-up state. The dashboard ' +
-        'itself is an internal system on the office network and is not linked from ' +
-        'this site.'
+        '— how many leads, at what tier, in what follow-up state. The redaction is ' +
+        'pixelation before blur, because a blur of small text can be read back and a ' +
+        'destroyed block cannot.',
+        'Three further screens were captured and deliberately not published: the ' +
+        'customer inbox, the briefing page and the team-access table. Each is ' +
+        'described in words above, and describing a screen and publishing a picture of ' +
+        'it are not the same disclosure — between them they hold real customers by ' +
+        'name, a per-person record of what colleagues did, and every account and ' +
+        'permission in the workspace. The build script lists them and the reason, so ' +
+        'the decision not to ship them is recorded next to the ones that shipped. The ' +
+        'dashboard itself is an internal system on the office network and is not linked ' +
+        'from this site.'
       ] },
 
       /* ----------------------------------------------------------- 7. outcomes */
@@ -843,19 +843,17 @@ export const CASE_STUDIES = {
     kind: 'Planning systems',
     brands: 'K-PICK Trading Corp.',
     platform: 'K-PICK Marketing & Operations Dashboard',
-    scope: 'Nine working screens',
+    scope: 'Eleven working screens',
     lead: 'The planning systems behind the published work: the calendars, the content ' +
           'studio and the records they run on, inside the K-PICK Marketing & ' +
           'Operations Dashboard — which has its own case study.',
     sections: [
       { id: 'overview', title: 'Project overview', basis: 'verified', body: [
-        'Nine screens from the K-PICK Marketing & Operations Dashboard: the overview, ' +
-        'the product records, the e-commerce alerts, the content calendar and the ' +
-        'Content Studio, content analytics, SEO Management, the script generator and ' +
+        'Eleven screens from the K-PICK Marketing & Operations Dashboard: the ' +
+        'overview, the e-commerce campaign feed, the connected social accounts and ' +
+        'the publishing queue, post analytics, SEO Management, the content calendar ' +
+        'and the Content Studio, the 3D Showroom, the aesthetic-clinic register and ' +
         'the lead register.',
-        'They are October captures and the interface was rebuilt in late November, ' +
-        'which the dashboard case study goes into. They are the system as it was on ' +
-        'the day they were taken, not as it looks this week.',
         'The scope-of-work record places Hub operation at manager level inside the ' +
         'role, covering Products, Pricing Approvals, SEO, Content Studio, Content ' +
         'Calendar, Script Generator, leads, tasks and reporting.'

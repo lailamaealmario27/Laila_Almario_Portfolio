@@ -12,19 +12,25 @@ const portfolioSets = {
      button sits earlier in the DOM than these, so it is still image 1 of the social
      gallery in the viewer.
 
-     These eight are the rest of the dashboard, in sidebar order. Every one is redacted
+     These ten are the rest of the dashboard, in sidebar order. Every one is redacted
      before it ships -- see catalogue/build_hub_screenshots.py for which region on
      which screen, and the rule that put it there. Never replace one of these with a raw
-     screenshot. */
+     screenshot.
+
+     Recaptured 2026-12-01, replacing the 2026-10-28 set taken before the November
+     rebuild. Three screens were supplied and deliberately not shipped; the build
+     script lists them and why. */
   social: [
-    ['hub-02-products.webp', 'Products', 'ERP-linked records, prices and promotion remarks'],
-    ['hub-03-ecommerce.webp', 'E-commerce alerts', 'Read-only ERP stock and shipping deadlines'],
-    ['hub-05-calendar.webp', 'Content calendar', 'A month planned, filtered by brand'],
-    ['hub-06-studio.webp', 'Content Studio', 'The same month as production work'],
-    ['hub-07-analytics.webp', 'Content analytics', 'Measured posts only, never estimated'],
-    ['hub-04-seo.webp', 'SEO Management', 'Listing checks, and how old the data is'],
-    ['hub-08-script.webp', 'Script generator', 'A call script drafted from a lead record'],
-    ['hub-09-leads.webp', 'HCP leads', 'Follow-up states (lead details redacted)']
+    ['hub-02-ecommerce.webp', 'E-commerce', 'Campaign ideas off a read-only ERP feed'],
+    ['hub-07-social.webp', 'Social media', 'Connected accounts, each with its last live check'],
+    ['hub-08-queue.webp', 'Publishing queue', 'One job per platform, approving never publishes'],
+    ['hub-05-analytics.webp', 'Post analytics', 'Measured posts only, never estimated'],
+    ['hub-06-seo.webp', 'SEO Management', 'Listing checks, and how old the data is'],
+    ['hub-03-calendar.webp', 'Content calendar', 'A month planned, filtered by brand'],
+    ['hub-04-studio.webp', 'Content Studio', 'The same month as production work'],
+    ['hub-09-showroom.webp', '3D Showroom', 'Fifteen smart door locks as 3D products'],
+    ['hub-10-clinics.webp', 'Aesthetic clinics', 'A register that prints its own failed check'],
+    ['hub-11-leads.webp', 'HCP leads', 'Follow-up states (lead details redacted)']
   ],
   design: [
     ['image-07-e0e49d68f8.webp', 'BER months campaign', 'Social creative'],
