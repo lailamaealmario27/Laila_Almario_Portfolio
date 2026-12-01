@@ -156,12 +156,49 @@ Pass the source directories as arguments to rebuild from the originals:
 python catalogue/build_catalogue.py "path/to/pages" "path/to/more pages"
 ```
 
+## The 3D viewers
+
+The **3D viewers** tab is the three interactive product viewers -- the lock and vault
+showroom, the syringe and needle viewer, and the Dalim surgical-access viewer -- covering
+286 products between them. The viewers themselves live outside this repository, with
+their own Blender projects; what ships here is ten renders and the case study.
+
+`catalogue/build_viewer_renders.py` does two things to each source render, and the second
+is the one worth knowing about:
+
+1. **Trim to content.** A render is framed for the viewer it was built for, not for a
+   gallery card. The syringe renders put a needle in the middle of a 1200px frame and
+   read as an empty rectangle at card size, so each image is cropped to the bounding box
+   of everything that differs from its backdrop. The backdrop is sampled from the corners
+   rather than assumed white -- these sit on everything from a dark grey wall to a pale
+   blue-grey sweep.
+2. **Pad to one ratio.** The ten renders arrive at six different shapes. Rather than crop
+   them to match (which cuts the ends off the long ones) or letterbox them (which shows
+   bars in a colour matching no render), the canvas is padded to 4:5 by stretching the
+   render's own edge pixels outward. On a flat backdrop that is invisible; on the lock
+   renders, dark wall above and light floor below, it continues both rather than drawing
+   a line across them. Nothing is scaled or cropped -- only the empty space changes.
+
+Because every file then lands at exactly 4:5, the rail reuses the existing `portrait`
+card shape and its cover crop has nothing left to cut.
+
+```sh
+python catalogue/build_viewer_renders.py "C:/Users/User/LEILA CLAUDE"
+```
+
+**Only `renders/` is used, never `references/`.** The reference folders beside each viewer
+hold the manufacturers' own catalogue photographs, which the models were built *from* --
+they are not Laila's work and none of them is in this repository.
+
 ## Kaia
 
 The **Desktop assistant** tab in Selected work is Kaia: a Python desktop assistant Laila
 designed and built, and the only thing in the portfolio that is her own software rather
 than her client work. She watches which app is in front, sorts the day into twelve
-categories, drafts the end-of-day report and pushes it to the K-PICK Hub.
+categories, drafts the end-of-day report and pushes it to the K-PICK Hub. Since October
+she also holds a conversation: the reasoning runs as a headless session per chat whose
+tools are limited to reading, searching and matching files, so there is no path from a
+message to a command, a write or a network call.
 
 The panel is written from the source, `assistant.py` in the parent folder -- the
 category rules, the private-window list, the wording rules in the report builders, the
@@ -267,8 +304,8 @@ To eyeball the result without opening Blender:
 
 Most source photos show one face of a product. Those faces carry the real artwork,
 rectified straight out of the photograph, including anything the mockup itself got
-odd: on the pen, K-PICK TRADING CORP. runs down the barrel while EROP | SUNGSHIM runs
-up it, and the model reproduces that rather than tidying it. Every surface that no photo shows is an
+odd: on the pen, K-PICK TRADING CORP. runs down the barrel while the manufacturer's
+lockup runs up it, and the model reproduces that rather than tidying it. Every surface that no photo shows is an
 informed mockup built from the same brand elements, is captioned as such on the
 surface itself, and raises a badge in the viewer while the camera is behind the
 product. The business cards are the exception: the photo shows both printed faces, so

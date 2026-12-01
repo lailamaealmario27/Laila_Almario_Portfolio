@@ -333,24 +333,26 @@ export const CASE_STUDIES = {
     kind: 'Internal product — marketing operations',
     brands: 'K-PICK Trading Corp.',
     platform: 'Internal web application, office network',
-    scope: 'Thirteen sections in eight groups',
+    scope: 'Eighteen sections in nine groups',
     lead: 'The workspace our marketing work runs through: monthly planning, content ' +
-          'production and review, team assignments, ERP-linked product records, and ' +
-          'the reporting that closes the day.',
+          'production and review, team assignments, ERP-linked product records, the ' +
+          'customer conversations, and the reporting that closes the day.',
     sections: [
       /* ------------------------------------------------------------ 1. summary */
       { id: 'summary', title: 'Summary', basis: 'verified', body: [
         'The K-PICK Marketing & Operations Dashboard is a single internal workspace ' +
         'for planning marketing activity, managing content production, coordinating ' +
-        'team tasks, monitoring connected business data and preparing reports. It ' +
-        'runs on the office network and is used by our marketing team.',
+        'team tasks, answering customers, monitoring connected business data and ' +
+        'preparing reports. It runs on the office network and is used by our ' +
+        'marketing team.',
         'It began as a multimedia dashboard — a calendar, a task list and a few ' +
-        'counters. It now covers eight areas of the work: Overview, Marketing, ' +
+        'counters. It now covers nine areas of the work: Overview, Marketing, ' +
         'E-commerce, Social Media, Content Creation, SEO Management, ' +
-        'Communities & Leads, and Team. Two desktop assistants, Kaia and Kibo, sit ' +
-        'alongside it and handle the daily reporting.',
-        'Access is granted per section, per action and per record, so each member ' +
-        'sees the part of the workspace they work in and nothing else.'
+        'Communities & Leads, Team, and the 3D Showroom. Two desktop assistants, ' +
+        'Kaia and Kibo, sit alongside it, and a second read-only page summarises the ' +
+        'output for readers who do not work inside it.',
+        'Access is granted per section, per tab, per action and per record, so each ' +
+        'member sees the part of the workspace they work in and nothing else.'
       ] },
 
       /* ----------------------------------------------- 2. problem and purpose */
@@ -381,38 +383,57 @@ export const CASE_STUDIES = {
         'Code: I set the requirement and the constraints, review what comes back ' +
         'against the real data, and decide what ships. The engineering judgement ' +
         'calls that I made are visible in the result — one sidebar row with internal ' +
-        'tabs instead of thirteen rows, a workflow state stored locally rather than ' +
-        'migrating 330 live Notion rows, and a missing number rendered as “not ' +
+        'tabs instead of eighteen rows, a workflow state stored locally rather than ' +
+        'migrating live Notion rows, and a missing number rendered as “not ' +
         'available” rather than as zero.',
+        'Two of those calls were to take something off the screen rather than add to ' +
+        'it. The discount-approval queue and the content planner were both removed ' +
+        'from the menu in November on my instruction, and in the same month the ' +
+        'opening screen was cut back to four numbers and two lists with everything ' +
+        'else behind a control. None of it was deleted. Deciding what a workspace ' +
+        'stops showing you is the part of this I was least prepared for and now ' +
+        'rate most highly.',
         'I also run the operations side: the monthly plan, the assignments, the ' +
-        'reviews and approvals, the product and listing records, and the reporting ' +
-        'that goes out.'
+        'reviews and approvals, the product and listing records, the customer ' +
+        'replies, and the reporting that goes out.'
       ] },
 
       /* -------------------------------------------------- 4. the feature groups */
       { id: 'features', title: 'What the sections do', basis: 'verified',
         body: [
-          'Eight groups, thirteen sections. Each card below says what the section is ' +
-          'for and whether it works today. “In development” means the code is built ' +
-          'and tested but something outside the dashboard — a platform approval, a ' +
-          'credential, an install — has not happened yet, so it does not work end to ' +
-          'end. I would rather say that than imply otherwise.'
+          'Nine groups and eighteen sections, sixteen of them reachable from the ' +
+          'menu, plus the pieces that sit alongside them. Each card below says what ' +
+          'the part is for and whether it works today. “In development” means the ' +
+          'code is built and tested but something outside the dashboard — a platform ' +
+          'permission, a credential, an install — has not happened yet, so it does ' +
+          'not work end to end. I would rather say that than imply otherwise.'
         ],
         items: [
           { name: 'Overview', status: 'live', body:
-            'The screen the day opens on: content and task progress, what to do ' +
-            'first, the week at a glance, upcoming posts, open tasks and the ' +
-            'products that need attention. It answers what to pick up next, and ' +
-            'deliberately shows nothing that would not change the next hour.' },
+            'The screen the day opens on, cut back in November to four numbers and ' +
+            'two lists — products needing action, open tasks, chats waiting from the ' +
+            'customer inbox, leads to follow up, what to do first today, and the ' +
+            'upcoming posts — with everything else behind a “show everything” ' +
+            'control rather than removed. It answers what to pick up next, and ' +
+            'deliberately shows nothing that would not change in the next hour.' },
 
-          { name: 'Marketing — products, pricing approvals, script generator',
+          { name: 'Marketing — products, damaged stock, script generator',
             status: 'live', body:
             'Product records built from the company ERP: details, pictures, stock ' +
             'and expiry, per-platform listing prices, categories, a margin and ' +
             'discount calculator, and dated promotion remarks so the team can see ' +
-            'which products need a push. Discount requests go through an approval ' +
-            'queue. Cost and margin figures are a separate permission from viewing ' +
-            'the product.' },
+            'which products need a push. Cost and margin figures are a separate ' +
+            'permission from viewing the product. Alongside them is a register for ' +
+            'physically damaged stock where one record is one physical batch rather ' +
+            'than one product, because two crates of the same item arrive damaged on ' +
+            'different days in different condition: a blank selling price means ' +
+            'nobody has priced it and stays distinct from a deliberate zero all the ' +
+            'way to disk, a partial release does not close the record, and the ' +
+            'module contains no delete function at all. The discount-approval queue ' +
+            'and the button that filed requests into it were both taken off the ' +
+            'interface in November — neither was deleted, and restoring either is ' +
+            'removing one styling class — so this card no longer claims that ' +
+            'workflow as a working step.' },
 
           { name: 'E-commerce — ERP-linked shop data', status: 'live', body:
             'Ten tabs reading one feed from the company ERP: stock and fulfilment ' +
@@ -425,17 +446,35 @@ export const CASE_STUDIES = {
             'added.' },
 
           { name: 'Social media — accounts, publishing queue, post analytics',
-            status: 'building', body:
-            'Account organisation by brand is built: Kokolock on Facebook and ' +
-            'TikTok, K-PICK E-commerce on Facebook and TikTok, K-PICK Medical on ' +
-            'Facebook and Instagram, each with a record of published posts. The ' +
-            'connection, publishing and analytics features are written and tested ' +
-            'but not connected: the Facebook developer registration is still ' +
-            'pending, and TikTok requires a public HTTPS address this dashboard does ' +
-            'not yet have. Until an account authorises a real request the section ' +
-            'reads “Awaiting account setup” and refuses every connect, publish and ' +
-            'sync call. Nothing is ever marked connected on the strength of a token ' +
-            'alone.' },
+            status: 'live', body:
+            'Three accounts are connected, and each record carries the timestamp of ' +
+            'the last live read that confirmed it against the platform, because ' +
+            'nothing here is marked connected on the strength of a stored token. Six ' +
+            'posts have been published to two brand Pages from the dashboard, each ' +
+            'carrying the platform’s own post id and link and a one-use key, so one ' +
+            'click can only ever be one post. Fourteen published posts on those ' +
+            'Pages are tracked for performance — reach, views, likes, comments and ' +
+            'clicks, ninety-six snapshots so far, each one read back from the ' +
+            'platform on a schedule rather than typed in. Publishing to Instagram is ' +
+            'not available through the connection we hold, the third brand Page ' +
+            'waits on its account holder, and no TikTok account is connected.' },
+
+          { name: 'Customer inbox — Messenger answered inside the workspace',
+            status: 'live', body:
+            'Its own section rather than a tab of Social media, so the person who ' +
+            'answers customers can be given it and nothing else — no posts, no ' +
+            'connected accounts, no products, no prices. Replying to a customer is ' +
+            'its own permission, separate from publishing, for exactly that reason. ' +
+            'Both connected Pages’ conversations arrive in one list with the thread ' +
+            'on the right and a composer that takes a pasted screenshot or a file. ' +
+            'The reply window is handled as the platform actually imposes it rather ' +
+            'than as one would like: inside a day a reply is ordinary, between a day ' +
+            'and a week it needs a permission the app does not yet hold and the page ' +
+            'says so instead of failing quietly, and past a week the composer is ' +
+            'hidden entirely and the page hands off rather than pretending a send ' +
+            'will work. An uncertain send is never retried, every reply carries a ' +
+            'one-use identifier, and the audit log records who replied in which ' +
+            'conversation and never the text.' },
 
           { name: 'Content Creation — calendar, Content Studio, analytics',
             status: 'live', body:
@@ -445,75 +484,171 @@ export const CASE_STUDIES = {
             'files, revision comments, who approved it and when, and — per platform ' +
             '— the live link and the real publication date. Submitted, approved and ' +
             'published are kept as three separate facts, because they are. Post ' +
-            'metrics are recorded against the content: TikTok counts can be read ' +
-            'from a public post link, while Facebook and Instagram figures are ' +
-            'entered by hand until those accounts are connected, and the page says ' +
-            'which is which.' },
+            'metrics are recorded against the content, and the page says where each ' +
+            'number came from: TikTok counts can be read from a public post link, ' +
+            'Facebook figures are now read from the platform for a post the ' +
+            'dashboard published or that was linked to it by its own address, and ' +
+            'Instagram figures are still entered by hand.' },
 
           { name: 'SEO Management', status: 'live', body:
             'Ten tabs for keeping marketplace listings accurate and consistent: ' +
             'product-title, category, description and thumbnail checks, keyword and ' +
             'search-position tracking, an optimiser, a modification log and daily ' +
-            'reports. Every change is logged with what it was before.' },
+            'reports. Sales and order figures now arrive with the ERP sync; ' +
+            'per-listing traffic — impressions, clicks, visitors, conversion — is ' +
+            'not in the ERP at all and is still a manual upload, and the section ' +
+            'says on its own banner how old its data is rather than presenting the ' +
+            'last real figures as current. Every change is logged with what it was ' +
+            'before.' },
 
           { name: 'Communities & Leads', status: 'live', body:
-            'Two lead registers — healthcare professionals met at PhilMed Expo, and ' +
-            'the peptide seller community — with tiers, owners, contact state, ' +
-            'follow-ups and a per-lead order history. A call-script helper drafts a ' +
-            'follow-up from the lead’s own details.' },
+            'Three lead registers — healthcare professionals met at PhilMed Expo, ' +
+            'the peptide seller community, and 321 aesthetic clinics across Metro ' +
+            'Manila — with tiers, owners, contact state, follow-ups and a per-lead ' +
+            'order history. The clinic register prints its own failed catalogue ' +
+            'check on its overview rather than tidying it into a clean list, a ' +
+            'refresh may never overwrite a status, an owner, a date or a note, and ' +
+            're-importing reads a file on disk rather than crawling anything. A ' +
+            'call-script helper drafts a follow-up from the lead’s own details.' },
 
           { name: 'Team — assignments, requests, logs and reports', status: 'live',
             body:
             'Task assignment, a requests-and-notes board with attachments and ' +
-            'notifications, daily logs, and the monthly summary. Permissions are ' +
-            'per section, per action — view, create, edit, comment, submit, approve, ' +
-            'publish, delete, export, see financial detail — and per record scope, ' +
-            'so a member can be limited to the items assigned to them. Financial ' +
-            'detail and private reports are their own grants and are off by ' +
-            'default.' },
+            'notifications, daily logs, and the monthly summary. Permissions are per ' +
+            'section, per tab, per action and per record scope: twelve actions — ' +
+            'including “reply to a customer”, which exists on its own precisely so ' +
+            'the person who answers customers is not thereby allowed to post in a ' +
+            'brand’s name — and four record scopes, with the tightest as the ' +
+            'default. The per-tab gate is enforced on the server rather than in the ' +
+            'menu, so somebody narrowed to one tab cannot reach another tab’s data ' +
+            'through its own address. A path matching no rule resolves to ' +
+            'unclassified and is denied rather than allowed, and a test walks the ' +
+            'application’s own route table and fails the build if any of its 276 ' +
+            'routes is unaccounted for — so a new route is a failing test rather ' +
+            'than a quiet hole. Assignment on the shared task board was added ' +
+            'without touching that board: it has no assignee field and this did not ' +
+            'add one, so the assignment lives in the workspace’s own store under the ' +
+            'same record identifier and is joined on when the page is read. One ' +
+            'function both fills the dropdown and validates the save, read-only ' +
+            'accounts are never assignable because assigning work to someone who ' +
+            'cannot mark it done is a dead end, and unassigned is the default three ' +
+            'separate ways, because a dropdown that remembers the last person is ' +
+            'exactly how work lands quietly on the wrong one.' },
+
+          { name: '3D Showroom — the product range as a catalogue', status: 'live',
+            body:
+            'A browsable catalogue of the whole 3D product range, sitting over the ' +
+            'three interactive viewers described in their own case study and not ' +
+            'modifying them — the page drives them through control hooks they ' +
+            'already had. 286 products across the needle and syringe, surgical ' +
+            'access, and lock and vault ranges, each with a status and a ' +
+            'description; 283 are ready and three are held back because they are ' +
+            'combinations the source catalogue does not contain. A person gets their ' +
+            'own favourites and recently-viewed list, and the usage tab reports how ' +
+            'long a product was actually looked at rather than how often a page was ' +
+            'opened — counted in one-second ticks while the page is visible and ' +
+            'someone is still touching it, against the server’s clock, so a session ' +
+            'can never be credited with more time than it existed. Products can only ' +
+            'arrive by re-reading the viewers: there is no way to add one by hand, ' +
+            'and no field anywhere that could hold a web address or a script.' },
+
+          { name: 'Content planner — the three brand calendars', status: 'building',
+            body:
+            'A longer-range planner holding a campaign roadmap, an advance shooting ' +
+            'schedule, a hook generator, a content bank and per-brand targets across ' +
+            'the medical, e-commerce and Kokolock calendars, with the rule that the ' +
+            'medical account does not sell enforced inside it rather than remembered. ' +
+            'Its pages, routes, grants and records are intact and its items are all ' +
+            'still at the first of its stages. I took it off the menu in November ' +
+            'and nothing has been decided about whether it comes back, so it would ' +
+            'be dishonest to show it as part of the working week.' },
+
+          { name: 'The briefing page — a read-only view for readers outside the ' +
+                  'workspace', status: 'live', body:
+            'A second, separate page for the readers who need to see what came out ' +
+            'of the workspace without working inside it. It is laid out as a feed of ' +
+            'the brands’ real published posts, each opening to its full caption, ' +
+            'photo carousel and reaction counts, with panels alongside for the lead ' +
+            'registers, the 3D catalogue, the content pipeline and the inbox, and a ' +
+            'column of what is in progress and what is overdue. It rebuilds itself ' +
+            'from source whenever the page is more than half an hour old, because ' +
+            'the platform’s picture links expire within days. The interface switches ' +
+            'between English and Korean — labels, dates, panels and buttons — while ' +
+            'the content itself stays exactly as it was written, because a caption ' +
+            'is the thing that was published and translating it would make the page ' +
+            'show something that was never posted. Completed work is drawn from ' +
+            'signed records only, on the same evidence levels the daily report uses, ' +
+            'so nothing reaches the page that somebody did not demonstrably do. ' +
+            'Reach is a fixed list of four accounts rather than a permission grant: ' +
+            'this page sits outside the workspace’s access model altogether.' },
 
           { name: 'Kaia — my assistant', status: 'live', body:
             'A desktop assistant on my own machine, also reachable on Telegram. I ' +
             'talk to it in English or Tagalog: it answers questions about the ' +
             'dashboard’s own data, keeps reminders, runs service and test checks, ' +
             'helps with writing, and records what I did so the evening report is ' +
-            'already drafted. It runs a fixed set of named jobs — it cannot be sent ' +
-            'code to execute, and it does not act on the dashboard on my behalf.' },
+            'already drafted. Its reasoning runs as a separate headless session per ' +
+            'conversation, and the shape of that is the safety design: the only ' +
+            'tools it is given are read, search and file-match, so there is no path ' +
+            'from a message to a command, a write or a network call. It proposes and ' +
+            'waits — detect, explain, propose, await authorisation, execute, verify, ' +
+            'report — and silence, chat and elapsed time are never read as approval. ' +
+            'A daily spend ceiling stops a runaway conversation costing money, and a ' +
+            'test run is explicitly flagged so that it is not a bill.' },
 
           { name: 'Kibo — the team assistant', status: 'building', body:
             'The same assistant under a different name, for our content creator’s ' +
-            'PC: work updates and his half of the reporting. The package is built ' +
-            'and ready to install; until it is running on his machine the report ' +
-            'labels his section “never connected” rather than inventing a quiet ' +
-            'day.' },
+            'PC, sending his own updates to the workspace under its own device ' +
+            'credential. Each machine has its own credential and its own scopes, and ' +
+            'a credential is never re-issued to widen a scope. The workspace treats ' +
+            'an assistant’s presence as evidence rather than assumption: it counts ' +
+            'as running only on a recent heartbeat or a recent sync and otherwise ' +
+            'reads as not reachable, and a heartbeat deliberately does not refresh ' +
+            'the sync time, because arriving is not the same as having sent ' +
+            'anything. It is not reporting at the moment, and the thing I will not ' +
+            'do is infer why from here: the report labels that section not connected ' +
+            'rather than inventing a quiet day.' },
 
           { name: 'Consolidated daily and monthly report', status: 'live', body:
             'One report, three sections: the content creator’s work, my workflow, ' +
             'and next actions. Every line comes from a record with a signature and ' +
-            'a time — a submission, an approval, a publication — and there is no ' +
-            'code path that turns a missing update into a claim about a person. ' +
-            'Application usage is shown separately as context and never read as ' +
-            'completed work. It is prepared as a draft on a schedule; I review it ' +
-            'and send it. It never sends itself.' },
+            'a time — a submission, an approval, a publication. Only a signed record ' +
+            'counts as delivered work; anything the machine merely observed sits at ' +
+            'the bottom level and is excluded from the company report altogether, so ' +
+            'the report can say a day is incomplete and can never say a person was ' +
+            'idle. It is prepared as a draft on a schedule; I review it and send it. ' +
+            'It never sends itself.' },
 
-          { name: 'Automatic publishing and scheduling', status: 'building', body:
-            'The publishing queue is built: one job per platform, duplicate ' +
-            'prevention built into the store, and an uncertain result reconciled ' +
-            'against the platform rather than retried, because the failure mode of ' +
-            'guessing is posting twice on a brand’s page. Approving content never ' +
-            'publishes it — that is deliberate and enforced in the code. Nothing ' +
-            'can actually be published from here until the platform accounts are ' +
-            'connected, and public posting to TikTok additionally needs an audit ' +
-            'that has not been applied for.' },
+          { name: 'Automatic publishing and scheduling', status: 'live', body:
+            'The publishing queue is one job per platform, with duplicate prevention ' +
+            'built into the store and an uncertain result reconciled against the ' +
+            'platform rather than retried, because the failure mode of guessing is ' +
+            'posting twice on a brand’s page. Approving content never publishes it — ' +
+            'that is deliberate and enforced in the code. Seven jobs have been ' +
+            'through the queue, six published and one removed, all of them to ' +
+            'Facebook Pages. Instagram cannot be published to through the connection ' +
+            'we hold, and scheduled public posting to TikTok is not a route this ' +
+            'dashboard has.' },
 
-          { name: 'Live platform analytics and shop monitoring', status: 'planned',
+          { name: 'Live platform analytics and shop monitoring', status: 'building',
             body:
-            'Reading reach, engagement and account health directly from Facebook, ' +
-            'Instagram and TikTok needs those accounts connected and the analytics ' +
-            'scopes granted. Some figures are not available from the platforms at ' +
-            'all — TikTok’s API does not return reach, saves or watch time — and ' +
-            'those are shown as not available rather than estimated. Shopee ' +
-            'affiliate data is not available to an account of our type.' }
+            'Post performance now reads itself from Facebook: reach, views, likes, ' +
+            'comments and clicks against the published post, re-read on a schedule, ' +
+            'with the time of the read kept beside the figure. Account health and ' +
+            'the equivalent Instagram and TikTok numbers do not. Some of those ' +
+            'figures are not available from the platforms at all — TikTok’s API does ' +
+            'not return reach, saves or watch time — and those are shown as not ' +
+            'available rather than estimated. Shopee affiliate data is not available ' +
+            'to an account of our type.' },
+
+          { name: 'After-hours automatic replies', status: 'building', body:
+            'A rule set for the hours nobody is watching the inbox: one away message ' +
+            'per conversation per night, plus an answer drawn from a short list of ' +
+            'approved questions, in words typed into the settings rather than ' +
+            'composed on the spot. The rules are configured and it has not sent one ' +
+            'message — the store holds no automatic reply at all. What exists is the ' +
+            'rule set, not a record of it running, and I would rather say that than ' +
+            'let a configured feature read as a working one.' }
         ] },
 
       /* ------------------------------------------------------------ 5. workflow */
@@ -529,22 +664,23 @@ export const CASE_STUDIES = {
           'He produces it and submits the files against the calendar item, so the ' +
           'plan and the work are the same record.',
           'I review it. I either request a revision with comments, or approve it.',
-          'Approved content is published or scheduled through the configured ' +
-          'integrations where a platform connection exists; otherwise it is posted ' +
-          'manually and the live link and real publication date are recorded against ' +
-          'the item.',
-          'Results are recorded against the same item, so the plan, the production ' +
-          'history and the performance history stay joined.',
+          'Approving it does not publish it. Approved content for a connected ' +
+          'Facebook Page can be published or scheduled from here through the queue; ' +
+          'everything else is posted by hand and the live link and real publication ' +
+          'date are recorded against the item.',
+          'Results are recorded against the same item — read back from the platform ' +
+          'where the connection allows it, entered by hand where it does not, and ' +
+          'labelled either way — so the plan, the production history and the ' +
+          'performance history stay joined.',
           'At the end of the day the report is assembled from those records. I read ' +
           'it, correct anything, and send it.'
         ] },
 
       /* --------------------------------------------------------- 6. screenshots */
       { id: 'screens', title: 'Screenshots', basis: 'verified', body: [
-        'Nine screens, all current. The one above is the Overview: eight navigation ' +
-        'groups down the left, the counters that decide what gets touched first, the ' +
-        'week at a glance, the single thing to do first, and the next posts across ' +
-        'three brands.',
+        'Nine screens. The one above is the Overview: the navigation groups down the ' +
+        'left, the counters that decide what gets touched first, the single thing to ' +
+        'do first, and the next posts across the brands.',
         'In the gallery below it — Products, where ERP records become marketing work, ' +
         'with per-platform prices and promotion remarks; E-commerce alerts, marked ' +
         'read-only on the screen itself, showing stock and shipping deadlines per ' +
@@ -553,7 +689,20 @@ export const CASE_STUDIES = {
         'and for-approval states; content analytics, which reports only what was ' +
         'actually measured; SEO Management, which says on its own banner how old its ' +
         'data is; the call-script generator; and the lead register.',
-        'Two of those are worth looking at for what they refuse to do. The analytics ' +
+        'These were captured at the end of October, and the interface was rebuilt in ' +
+        'late November — a lighter page ground, the opening screen cut to a fraction ' +
+        'of its former height, a collapsible icon rail, and two rows taken out of ' +
+        'the menu. So they are honest screens of a system that has since moved on, ' +
+        'and the sections added since — the customer inbox, the 3D Showroom, the ' +
+        'briefing page — are described here but not pictured. New captures are the ' +
+        'next job on this case study. I would rather date them than imply they are ' +
+        'current.',
+        'The clearest sign of that gap is on the first screen: its product counter ' +
+        'reads 490, and the catalogue holds 734 today. The counter was right in ' +
+        'October. Rather than quietly swap in a newer number next to an older ' +
+        'picture, both are here with their dates on them — which is the same rule ' +
+        'the dashboard itself follows when its data is stale.',
+        'Two of them are worth looking at for what they refuse to do. The analytics ' +
         'screen says “2 of 12 posts reported it” above every figure and “no group yet ' +
         'has enough measurable posts to rank” where a ranking would normally go. The ' +
         'SEO screen leads with a red banner saying the latest report is missing and ' +
@@ -574,20 +723,33 @@ export const CASE_STUDIES = {
         'What can be counted, counted from the project itself. No performance, ' +
         'time-saving or adoption figures are claimed here, because none has been ' +
         'measured.',
-        'Thirteen sections across eight groups, with permissions defined per ' +
-        'section, per action and per record scope. 490 products in the ERP-linked ' +
-        'catalogue, 489 of them carrying a picture imported from the ERP. Real ' +
-        'marketplace listings readable per product across three platforms. Around ' +
-        '330 rows in the two content calendars, each able to carry the full ' +
-        'production workflow. Ten e-commerce tabs served by a single ERP call per ' +
-        'page load.',
+        'Eighteen sections across nine groups, sixteen of them on the menu, with ' +
+        'fifty-two tabs inside them and permissions defined per section, per tab, ' +
+        'per action and per record scope. 734 products in the ERP-linked catalogue ' +
+        'at the most recent sync — 560 listed on the page and 174 hidden as phased ' +
+        'out by one shared test — of which 491 of the listed products carry a ' +
+        'picture in the dashboard, 412 of those imported from the ERP and the rest ' +
+        'taken from the live marketplace listings. Real marketplace listings ' +
+        'readable per product across three platforms. Ten e-commerce tabs served by ' +
+        'a single ERP call per page load. 286 products in the 3D catalogue over ' +
+        'three viewers. 232 completed work items on the briefing page.',
         'The work is held up by its own test suites rather than by inspection, and ' +
         'they are run before anything is treated as working. One finding is worth ' +
         'naming: over 400 passing checks once sat on top of a data shape the ERP ' +
         'does not actually send, because the test fixture and the code had been ' +
         'built from the same written handoff. The real feed was compared field by ' +
         'field, four mismatches were corrected, and every reader now accepts both ' +
-        'shapes. A fixture cannot verify the document it came from.'
+        'shapes. A fixture cannot verify the document it came from.',
+        'Two findings came out of building the permission model rather than out of ' +
+        'testing it, and both were holes rather than bugs. Every uploaded attachment ' +
+        '— content drafts, request photos, product pictures — had until then been ' +
+        'readable by anyone not logged in at all, which was measured rather than ' +
+        'suspected. And a reader that quietly replaced an unreadable store with an ' +
+        'empty one had cost a day of content records in October; the fix makes that ' +
+        'reader refuse and keep the damaged file instead. The same shape was then ' +
+        'looked for across the other stores and found in ten more. Three carry the ' +
+        'fix today and the rest are on the list, which is the honest state of it: ' +
+        'finding a defect in one place is not the same as having finished with it.'
       ] },
 
       /* -------------------------------------------------------------- 8. stack */
@@ -598,12 +760,19 @@ export const CASE_STUDIES = {
         'single change is one targeted edit rather than a rebuild.',
         'Data comes from the company ERP over the office network (read-only, two ' +
         'separate keys for two separate feeds), from Notion for the content ' +
-        'calendars, and from Google Sheets for the expo lead list. The workflow ' +
+        'calendars, from Google Sheets for the expo lead list, and from the Facebook ' +
+        'Pages API for the connected accounts and their post figures. The workflow ' +
         'records, permissions and audit trail are local JSON stores. Passwords are ' +
         'hashed; any stored platform token is encrypted at rest; every credential ' +
         'file is excluded from version control.',
         'The two assistants are Python: a desktop application with a Telegram ' +
         'interface, talking to the dashboard through its API with a device token. ' +
+        'The conversational half runs a headless Claude Code session per chat, with ' +
+        'the session kept on disk so a reply still has its context after a restart, ' +
+        'and with its tool access limited to reading, searching and matching files. ' +
+        'A local model was tried first and abandoned — the machine had less free ' +
+        'disk than the model needed — and that is worth recording because it is the ' +
+        'reason the design went the way it did rather than a preference.',
         'Chart colours were checked against a contrast and colour-vision validator ' +
         'rather than chosen by eye, and no data series uses the red, green or amber ' +
         'that mean something else on these screens.'
@@ -611,19 +780,28 @@ export const CASE_STUDIES = {
 
       /* ------------------------------------------------------------- 9. status */
       { id: 'status', title: 'Current development status', basis: 'verified', body: [
-        'In daily use: Overview, Marketing (products, pricing approvals, script ' +
-        'generator), E-commerce, Content Creation, SEO Management, Communities & ' +
-        'Leads, Team, Kaia, and the consolidated reporting.',
-        'In development, blocked outside the dashboard: social account connection, ' +
-        'automatic publishing and platform analytics all wait on the Facebook ' +
-        'developer registration clearing, a public HTTPS address, and — for public ' +
-        'TikTok posting — a platform audit. Kibo is built and waiting to be ' +
-        'installed on our content creator’s PC. Backfilling submission deadlines ' +
-        'across the existing calendar items is a one-time run I have not yet made.',
-        'Planned or not available: making the four middle content states visible ' +
-        'inside Notion would need a schema change on 330 live rows and is a separate ' +
-        'decision; a read-only ERP service account would replace the personal login ' +
-        'the product-image importer currently uses; Shopee affiliate data is not ' +
+        'In daily use: Overview, Marketing, E-commerce, Social Media, Content ' +
+        'Creation, SEO Management, Communities & Leads, Team, Kaia, the briefing ' +
+        'page, and the consolidated reporting.',
+        'Connected and working, but not yet part of the daily round: the customer ' +
+        'inbox and the 3D Showroom. Both do what they say; neither has a usage ' +
+        'record I would call a habit yet, and I would rather name that than let ' +
+        '“live” carry a claim about adoption it has not earned.',
+        'In development: the team assistant is installed and has reported, and is ' +
+        'not reporting at the moment. The after-hours automatic replies are ' +
+        'configured and have never sent a message. Account health and Instagram and ' +
+        'TikTok figures are not read from the platforms. Backfilling submission ' +
+        'deadlines across the existing calendar items is a one-time run I have not ' +
+        'yet made.',
+        'Off the menu since November, on my instruction, with nothing deleted: the ' +
+        'discount-approval queue and the content planner. A seasonal theme that ran ' +
+        'through most of November was removed the same way at the end of it.',
+        'Planned or not available: publishing to Instagram is not available through ' +
+        'the connection we hold; scheduled public posting to TikTok is not a route ' +
+        'this dashboard has; making the four middle content states visible inside ' +
+        'Notion would need a schema change on live rows and is a separate decision; ' +
+        'a read-only ERP service account would replace the personal login the ' +
+        'product-image importer currently uses; Shopee affiliate data is not ' +
         'available to an account of our type.'
       ] },
 
@@ -645,6 +823,16 @@ export const CASE_STUDIES = {
         'dashboard refuses to show is as much of the design as deciding what it ' +
         'shows; and that a test suite built from the same document as the code it ' +
         'tests proves only that you read the document consistently.'
+      ] },
+      { id: 'removals', title: 'Taking things away', basis: 'draft', body: [
+        'Suggested, for your confirmation, because the files show the decisions but ' +
+        'not the reasoning: November was mostly subtraction — the opening screen cut ' +
+        'to four numbers and two lists, the approval queue and the planner taken off ' +
+        'the menu, the seasonal theme removed, two rows hidden without deleting ' +
+        'anything. Was that a response to the workspace having grown past what one ' +
+        'person could hold, and would you describe it as the thing you learned most ' +
+        'from? It is the most interesting pattern in five weeks of changes and the ' +
+        'only one I cannot source.'
       ] }
     ]
   },
@@ -890,6 +1078,127 @@ export const CASE_STUDIES = {
   },
 
   /* ---------------------------------------------------------------- assistant */
+  /* ------------------------------------------------------------------ viewers */
+  viewers: {
+    title: 'Interactive 3D product viewers',
+    kind: 'Interactive product tools',
+    brands: 'Three manufacturers, via K-PICK Trading Corp.',
+    platform: 'Browser applications, and a section of the K-PICK dashboard',
+    scope: 'Three viewers, 286 products',
+    lead: 'Three browser viewers built from manufacturers’ catalogues as real 3D ' +
+          'geometry — so a product can be turned, opened and operated by someone ' +
+          'who has never held one.',
+    sections: [
+      { id: 'overview', title: 'Project overview', basis: 'verified', body: [
+        'Three interactive viewers covering 286 products across the ranges we ' +
+        'distribute: 22 smart door locks and vaults, 214 syringes and needles, and ' +
+        '50 surgical access devices. Each product is modelled geometry rather than ' +
+        'a photograph, so it can be orbited, taken apart and put back together in a ' +
+        'browser.',
+        '283 of the 286 are finished. Three are held back and labelled for review ' +
+        'rather than quietly shipped, because they are size-and-gauge combinations ' +
+        'that do not appear in the source catalogue at all — and a viewer that ' +
+        'invents a product the manufacturer does not make is worse than one with a ' +
+        'gap in it.',
+        'They were built to be opened in front of a customer, which is the ' +
+        'constraint that shaped everything else about them.'
+      ] },
+
+      { id: 'objective', title: 'Why they exist', basis: 'analysis', body: [
+        'A catalogue photograph answers “what does it look like”. These products are ' +
+        'bought on distinctions a photograph cannot show: whether a syringe takes a ' +
+        'slip fitting or a threaded lock one, what the inside of a vault door ' +
+        'carries, how an access device opens. Those are the questions that decide a ' +
+        'purchase and the questions a printed page keeps losing.',
+        'Two of the rail images on this panel are the clearest case — the same ' +
+        'syringe at the same scale, once with a plain tapered connector and once ' +
+        'with the threaded collar that locks a needle on. Side by side the ' +
+        'difference is obvious in a second. In a catalogue it is a line of text that ' +
+        'the reader has to already understand.'
+      ] },
+
+      { id: 'strategy', title: 'How the geometry is justified', basis: 'verified',
+        body: [
+        'The part I am most deliberate about is that each model says how it is known. ' +
+        'The source material is a manufacturer’s catalogue and a set of photographs, ' +
+        'not a dimensioned drawing, so a lot of what is on screen is a reading of a ' +
+        'picture — and the viewer says so, on the part itself. A feature carries a ' +
+        'note like “measured off the photo”, or “position follows the manual’s ' +
+        'diagram, approximate”, or a page reference to where the catalogue calls it ' +
+        'out, so a reader can tell a published dimension from one I solved for.',
+        'The same rule covers what the models pretend to do. The door locks run ' +
+        'their real documented sequences — a PIN can be typed on the keypad — and ' +
+        'the fingerprint reader is labelled as a demonstration that never reads a ' +
+        'real fingerprint. The point of saying so on the screen is that a convincing ' +
+        'demonstration is exactly the thing a customer would otherwise be entitled ' +
+        'to believe.',
+        'Where the manufacturer’s range does not contain something we were asked ' +
+        'for, that is recorded as absent rather than approximated into existence. ' +
+        'Three requested syringe variations are in that category.'
+      ] },
+
+      { id: 'constraints', title: 'Built for the room, not the office',
+        basis: 'verified', body: [
+        'The lock and vault showroom is a single file that makes no network request ' +
+        'of any kind — its 3D library is a local copy rather than a link — because ' +
+        'the laptop it gets opened on at an exhibition may have no usable wifi, and ' +
+        'a product demonstration that fails in front of a customer is worse than no ' +
+        'demonstration. It opens from a desktop shortcut with nothing running.',
+        'The other two are not yet at that standard and I would rather write that ' +
+        'down than claim the set is uniform: the syringe and surgical-access viewers ' +
+        'still pull a web font from the internet, so on a dead connection they open ' +
+        'and work but fall back to a system typeface. Making them match the lock ' +
+        'viewer is a small change I have not made.'
+      ] },
+
+      { id: 'stack', title: 'Technology', basis: 'verified', body: [
+        'Geometry is modelled in Blender and driven in the browser with Three.js. ' +
+        'The viewers are plain HTML, CSS and JavaScript with no framework and no ' +
+        'build step, which is what lets the lock showroom be one file.',
+        'One production note worth keeping: the renders are made with a ray-traced ' +
+        'engine on the graphics card rather than the real-time one, because the ' +
+        'real-time renderer crashes when driven headless on this machine. That is a ' +
+        'property of the box rather than of the work, and it is written down so the ' +
+        'next person does not spend the afternoon I spent finding it.',
+        'All three are also published into the dashboard’s 3D Showroom, which drives ' +
+        'them through control hooks they already had rather than modifying them, so ' +
+        'the viewers stay usable on their own.'
+      ] },
+
+      { id: 'outcomes', title: 'Verified outcomes', basis: 'verified', body: [
+        'Everything below is a count off the project itself.',
+        '286 products across three viewers — 214 syringes and needles, 50 surgical ' +
+        'access devices, 22 locks and vaults — of which 283 are finished and 3 are ' +
+        'marked for review. 15 door locks and 7 vaults carry both an exterior and an ' +
+        'interior model. The lock and vault showroom makes zero network requests.',
+        'No adoption figure is claimed. The viewers are published and openable; how ' +
+        'often they have been opened in front of a customer is not something the ' +
+        'project records, so it is not something I will assert.'
+      ] },
+
+      { id: 'improve', title: 'What I would improve', basis: 'analysis', body: [
+        'The two viewers that still fetch a web font should not, for the reason the ' +
+        'lock viewer already does not.',
+        'The provenance notes are good on the locks and thinner on the other two ' +
+        'ranges. The standard should be the same everywhere, because a note that ' +
+        'appears on some parts and not others reads as a claim that the unlabelled ' +
+        'ones are certain.'
+      ] },
+
+      { id: 'process', title: 'Role and process', basis: 'draft', body: [
+        'Needs confirming before this goes live. The project files establish the ' +
+        'models, the provenance notes, the offline build and the three products held ' +
+        'for review, and this case study is written only from those. What they do ' +
+        'not establish is who asked for the viewers and what they were used for in ' +
+        'the end — whether this was your idea or a request, and whether a viewer has ' +
+        'actually been opened in front of a customer or a supplier yet.',
+        'That last one changes the framing of the whole panel: a tool in use and a ' +
+        'tool that is ready to be used are different claims, and at the moment it ' +
+        'makes only the second.'
+      ] }
+    ]
+  },
+
   assistant: {
     title: 'Kaia, the desktop assistant',
     kind: 'Software I built',
@@ -897,13 +1206,14 @@ export const CASE_STUDIES = {
     platform: 'Windows desktop, Telegram, the K-PICK dashboard',
     scope: 'One Python application',
     lead: 'A desktop assistant I designed and built to turn a day of work into a ' +
-          'report, without reading anything it should not.',
+          'report, without reading anything it should not — and, since October, one ' +
+          'I can also hold a conversation with.',
     sections: [
       { id: 'overview', title: 'Project overview', basis: 'verified', body: [
         'A Python desktop application that watches which window is in front, sorts the ' +
         'day into twelve categories, drafts an end-of-day report and pushes it to the ' +
         'K-PICK Marketing & Operations Dashboard. It runs as an animated character on ' +
-        'the corner of the screen.',
+        'the corner of the screen, and answers on Telegram when I am away from it.',
         'It is the only item in this portfolio that is my own software rather than ' +
         'client work, and it is in a creative portfolio because the hardest decisions ' +
         'in it were about trust and wording rather than about code.'
@@ -929,6 +1239,31 @@ export const CASE_STUDIES = {
         'honesty of the tool.',
         'The version sent to the company group carries no durations at all. What was ' +
         'worked on is the company’s business; how long it took is mine.'
+      ] },
+      { id: 'conversation', title: 'Giving it something to think with',
+        basis: 'verified', body: [
+        'In October I added the half that answers. I can message it in English or ' +
+        'Tagalog and it replies about the dashboard’s own data, keeps a reminder, or ' +
+        'helps with a piece of writing. Its reasoning runs as a separate headless ' +
+        'session per conversation, kept on disk so a reply still has its context ' +
+        'after a restart — and she gets restarted often, by a health check, a ' +
+        'reboot, or me.',
+        'The safety design is the list of tools it is given, which is read, search ' +
+        'and file-match and nothing else. There is no path from something I type to ' +
+        'a command, a file write or a network call, which means the interesting ' +
+        'question is not whether it would misbehave but whether it is able to. It ' +
+        'proposes and waits: notice, explain, propose, wait for me to authorise, ' +
+        'then do it and report back. Silence is not approval, and neither is ' +
+        'elapsed time.',
+        'Two cost decisions sit in there too, and both exist because a chat turn ' +
+        'became a paid call rather than a free local one. There is a daily ceiling ' +
+        'that survives a restart, because a cap that forgets when the process dies ' +
+        'is not a cap. And a test run is explicitly flagged as one, so that checking ' +
+        'the thing works is not itself a bill.',
+        'It was meant to run a local model instead. That was abandoned for an ' +
+        'unglamorous reason — the machine had less free disk than the model needed — ' +
+        'and it is recorded here because it is why the design went this way, rather ' +
+        'than a preference I can take credit for.'
       ] },
       { id: 'challenges', title: 'Challenges', basis: 'verified', body: [
         'A tool that watches your screen is only acceptable if its limits are ' +

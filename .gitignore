@@ -25,3 +25,10 @@ node_modules/
 
 # Review contact sheets: useful locally, not part of the site.
 catalogue/PREVIEW-*.png
+
+# Laila's working review document. It was tracked until 2026-12-01 and this repository
+# is public, so everything it said up to that point is still readable in the history --
+# but nothing further is added to it. It carries open questions about attribution,
+# unconfirmed drafts and notes on what was held back, none of which is for a reader.
+# `.vercelignore` already stops Vercel serving it; that was never enough on its own.
+PORTFOLIO_CONTENT_REVIEW.md

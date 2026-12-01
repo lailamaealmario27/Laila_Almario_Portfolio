@@ -73,6 +73,24 @@ const portfolioSets = {
     ['kokolock-31.webp', 'Safety vaults', 'Page 31 of 32'],
     ['kokolock-32.webp', 'Safety vaults', 'Page 32 of 32']
   ],
+  /* The three interactive 3D product viewers. Every image here is a Blender render
+     of geometry built for the viewers -- not a manufacturer's catalogue photograph.
+     That distinction matters: the reference photos these were modelled from sit in
+     the viewers' own `references/` folders and are the manufacturers' work, so none
+     of them is in this rail. Rebuild with catalogue/build_viewer_renders.py, which
+     reframes each render to its own content before resizing. */
+  viewers: [
+    ['viewer-03-lock-on-door.webp', 'Smart door lock, in place', 'Lock and vault showroom'],
+    ['viewer-01-lock-exterior.webp', 'Keypad face', 'Lock and vault showroom'],
+    ['viewer-02-lock-interior.webp', 'Interior escutcheon', 'Lock and vault showroom'],
+    ['viewer-05-vault-open.webp', 'Vault interior', 'Lock and vault showroom'],
+    ['viewer-06-vault-shelved.webp', 'Shelved vault', 'Lock and vault showroom'],
+    ['viewer-04-vault-closed.webp', 'Vault, closed', 'Lock and vault showroom'],
+    ['viewer-09-connector-slip.webp', 'Slip connector', 'Syringe and needle viewer'],
+    ['viewer-10-connector-lock.webp', 'Lock connector', 'Syringe and needle viewer'],
+    ['viewer-07-access-device.webp', 'Surgical access device', 'Dalim viewer'],
+    ['viewer-08-access-port.webp', 'Single-port access', 'Dalim viewer']
+  ],
   events: [
     ['image-14-0a804db065.webp', 'Customer engagement', 'PhilMedical Expo'],
     ['image-15-133ef44b5e.webp', 'Exhibit support', 'On-site'],
@@ -98,8 +116,11 @@ $$('.media-rail[data-set]').forEach(rail => {
      object-fit:cover shows a zoomed slice of one, which tells a reader nothing about
      which screen they are looking at -- so it gets a card shaped like the screenshot
      and the image is contained rather than cropped. The lightbox is where it is read. */
+  /* `viewers` is portrait for the same reason `events` is, but it gets there a
+     different way: build_viewer_renders.py pads every render to exactly 4:5, so
+     the cover crop here has nothing left to cut. */
   const shape = set === 'design' ? ' square'
-    : set === 'events' || set === 'catalogue' ? ' portrait'
+    : set === 'events' || set === 'catalogue' || set === 'viewers' ? ' portrait'
     : set === 'social' ? ' wide' : '';
   rail.innerHTML = items.map(([file, title, type]) => {
     const full = `assets/images/${file}`;

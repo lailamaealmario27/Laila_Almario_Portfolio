@@ -230,7 +230,7 @@ def clean(made):
     made["notebook_cover"] = nb
 
     # The pen barrel is left exactly as photographed. In the supplied mockup the
-    # EROP | SUNGSHIM lockup runs up the barrel while K-PICK TRADING CORP. runs down
+    # manufacturer's lockup runs up the barrel while K-PICK TRADING CORP. runs down
     # it, so the two read in opposite directions; that is reproduced rather than
     # tidied up, because the model has to match the photo.
     print("  cleaned card_front, notebook_cover")
@@ -245,7 +245,7 @@ def build_reconstructed(made):
     """
     out = {}
     tote = made["tote_a_front"]
-    lockup = tote.crop((200, 240, 940, 680))          # K-PICK / EROP / SUNGSHIM lockup
+    lockup = tote.crop((200, 240, 940, 680))          # the distributor / manufacturer lockup
     swoosh = tote.crop((0, 890, 1024, 1130))          # the green / blue / red ribbon
 
     def tote_back(src, name):
