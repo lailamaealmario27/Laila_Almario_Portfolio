@@ -843,15 +843,19 @@ export const CASE_STUDIES = {
     kind: 'Planning systems',
     brands: 'K-PICK Trading Corp.',
     platform: 'K-PICK Marketing & Operations Dashboard',
-    scope: 'Four working views',
-    lead: 'The planning systems behind the published work: two content calendars and ' +
-          'a content studio, inside the K-PICK Marketing & Operations Dashboard — ' +
-          'which has its own case study.',
+    scope: 'Nine working screens',
+    lead: 'The planning systems behind the published work: the calendars, the content ' +
+          'studio and the records they run on, inside the K-PICK Marketing & ' +
+          'Operations Dashboard — which has its own case study.',
     sections: [
       { id: 'overview', title: 'Project overview', basis: 'verified', body: [
-        'Four views from the K-PICK Marketing & Operations Dashboard: the overview ' +
-        'screen, a medical content calendar, an e-commerce campaign calendar, and a ' +
-        'content studio for ideas and captions.',
+        'Nine screens from the K-PICK Marketing & Operations Dashboard: the overview, ' +
+        'the product records, the e-commerce alerts, the content calendar and the ' +
+        'Content Studio, content analytics, SEO Management, the script generator and ' +
+        'the lead register.',
+        'They are October captures and the interface was rebuilt in late November, ' +
+        'which the dashboard case study goes into. They are the system as it was on ' +
+        'the day they were taken, not as it looks this week.',
         'The scope-of-work record places Hub operation at manager level inside the ' +
         'role, covering Products, Pricing Approvals, SEO, Content Studio, Content ' +
         'Calendar, Script Generator, leads, tasks and reporting.'
@@ -870,7 +874,14 @@ export const CASE_STUDIES = {
         'medical schedule with its recurring weekly formats can be read without ' +
         'e-commerce campaign bursts running through it.',
         'The content studio holds ideas and captions before they become scheduled ' +
-        'posts, which keeps a backlog separate from a commitment.'
+        'posts, which keeps a backlog separate from a commitment.',
+        'The rest are the records the planning runs on rather than the plan itself: ' +
+        'the product list the calendar draws from, the stock and shipping alerts that ' +
+        'decide what is worth promoting this week, the analytics screen that reports ' +
+        'only the posts that were actually measured, the listing checks, the script ' +
+        'generator, and the lead register with every identifying detail destroyed. ' +
+        'Put together they are the argument that planning is not a calendar on its ' +
+        'own — it is a calendar standing on records that have to be true.'
       ] },
       { id: 'process', title: 'Role and process', basis: 'draft', body: [
         'The scope record establishes that the Hub is operated and administered at ' +
