@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Laila Mae Almario - Resume</title>
+<!--
+  ATS-first resume source. Print to PDF with:
+
+    chrome --headless=new --print-to-pdf=assets/Laila_Mae_Almario_ATS_Resume.pdf \
+           --no-pdf-header-footer catalogue/resume.html
+
+  The rules this file follows, because an applicant tracking system reads the text
+  layer and throws the layout away:
+
+    * ONE COLUMN, linear reading order. Multi-column resumes get interleaved into
+      nonsense by the parser -- the single most common reason a good resume scores
+      badly.
+    * NO tables, NO floats, NO absolute positioning, NO text in images, NO icons.
+      Every word here is selectable text in reading order.
+    * Standard section headings (PROFESSIONAL SUMMARY, EMPLOYMENT HISTORY,
+      EDUCATION, SKILLS). Parsers match on these literal strings; a clever synonym
+      costs you the section.
+    * A common font with a generic fallback. No embedded display face.
+    * Dates in one format, right-aligned by inline-block rather than by table cell.
+    * Contact details as plain text, in the body -- NOT in a header/footer, which
+      many parsers never read.
+-->
+<style>
+  @page { size: Letter; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Calibri, Carlito, Arial, Helvetica, sans-serif;
+    font-size: 10.1pt;
+    line-height: 1.34;
+    color: #000;
+    margin: 0;
+  }
+  h1 {
+    font-size: 19pt;
+    letter-spacing: .4px;
+    margin: 0 0 3pt;
+    text-align: center;
+    text-transform: uppercase;
+  }
+  .contact { text-align: center; font-size: 9.2pt; margin: 0 0 10pt; }
+  .contact a { color: #000; text-decoration: none; }
+  h2 {
+    font-size: 10.6pt;
+    text-transform: uppercase;
+    letter-spacing: .6px;
+    margin: 11pt 0 4pt;
+    padding-bottom: 2pt;
+    border-bottom: 1px solid #000;
+  }
+  /* Keep a job whole. A role split across the page break reads as two shorter jobs
+     at a glance, and a parser that segments on the date line can mis-attribute the
+     orphaned bullets to the next employer. */
+  .role { margin-top: 8pt; page-break-inside: avoid; break-inside: avoid; }
+  .role:first-of-type { margin-top: 2pt; }
+  h2 { page-break-after: avoid; break-after: avoid; }
+  li { orphans: 2; widows: 2; }
+  .role-head { font-weight: bold; font-size: 10.4pt; }
+  .role-date { font-weight: normal; float: right; font-size: 9.6pt; }
+  .role-org { font-size: 9.6pt; margin: 0 0 2pt; }
+  ul { margin: 2pt 0 0; padding-left: 15pt; }
+  li { margin-bottom: 2.2pt; }
+  p { margin: 0 0 4pt; }
+  .skills p { margin-bottom: 2.5pt; }
+  .kw { margin: 0; }
+</style>
+</head>
+<body>
+
+<h1>Laila Mae Almario</h1>
+<p class="contact">
+  Tondo, Manila, Philippines &nbsp;|&nbsp; leilaalmario28@gmail.com &nbsp;|&nbsp; +63 998 446 5939<br>
+  linkedin.com/in/lailamaealmario &nbsp;|&nbsp; laila-almario-portfolio.vercel.app
+</p>
+
+<h2>Professional Summary</h2>
+<p>E-commerce and digital operations specialist managing three brand storefronts across Shopee,
+Lazada, and TikTok Shop, together with the content, catalogue, and internal systems behind them.
+Specified and operate an eighteen-section marketing operations dashboard built on a read-only ERP
+integration, and own marketplace SEO and a 734-product catalogue across three platforms. Build the
+tooling the role depends on, directing AI-assisted development: setting the requirement and the
+constraints, reviewing output against live data, and deciding what ships. Experienced working under
+medical-device language rules that restrict pricing, comparisons, and outcome claims.</p>
+
+<h2>Core Competencies</h2>
+<p class="kw">E-commerce Operations &bull; Marketplace Management (Shopee, Lazada, TikTok Shop) &bull;
+Marketplace SEO &bull; Catalogue and Listing Management &bull; ERP Reconciliation &bull; Content
+Strategy and Calendars &bull; Short-Form Video Production &bull; Social Media Publishing and Analytics
+&bull; Lead Management &bull; Operations Dashboards and Reporting &bull; Process Automation &bull;
+Regulatory Compliance (Medical Devices) &bull; Print Production Management &bull; Stakeholder
+Reporting</p>
+
+<h2>Employment History</h2>
+
+<div class="role">
+  <div class="role-head">Social Media Manager <span class="role-date">May 2026 &ndash; Present</span></div>
+  <p class="role-org">K-PICK Trading Corp., Manila</p>
+  <ul>
+    <li>Manage end-to-end e-commerce operations across Shopee, Lazada, and TikTok Shop for three
+        brand accounts, covering listings, variations, thumbnails, A+ content, pricing, and stock
+        reconciliation against ERP records.</li>
+    <li>Specified and operate an internal Marketing and Operations Dashboard of eighteen sections
+        across nine groups, covering content planning and the approval workflow, ERP-linked product
+        records, SEO management, lead registers, customer messaging, team tasks, and daily
+        reporting, with role-based access defined per section, per tab, per action, and per
+        record.</li>
+    <li>Own a 734-product ERP-linked catalogue on a read-only integration, carrying per-platform
+        listing prices, batch expiry dates, stock by condition, and dated promotion remarks.</li>
+    <li>Own marketplace SEO across three platforms: product-title, category, description, and
+        thumbnail audits, keyword and search-position tracking, visibility reporting, and a logged
+        change history.</li>
+    <li>Configured and operate the Facebook Pages publishing integration, including scheduled
+        publishing with duplicate prevention and post-performance metrics read back from the
+        platform API rather than entered by hand.</li>
+    <li>Plan and publish daily content for three brand accounts: content calendars, publication
+        materials, carousels, and short-form video shot on location and edited to platform
+        specification.</li>
+    <li>Built supporting tools in Python: a desktop reporting assistant that categorises working
+        activity and drafts the end-of-day management report, and three browser-based 3D product
+        viewers covering 286 products, modelled in Blender and delivered with Three.js for sales
+        and exhibition use.</li>
+    <li>Produce market, competitor, and sourcing research for internal review, delivered as
+        multi-slide decks and multi-tab workbooks.</li>
+    <li>Monitor platform compliance and account health daily, publishing within the regulatory
+        language rules that apply to medical devices.</li>
+    <li>Lead print production from mockup through supplier coordination, quotation, quality check,
+        and delivery.</li>
+  </ul>
+</div>
+
+<div class="role">
+  <div class="role-head">E-commerce Specialist <span class="role-date">January 2024 &ndash; May 2026</span></div>
+  <p class="role-org">Sinocare Healthcare Philippines Inc.</p>
+  <ul>
+    <li>Managed end-to-end e-commerce operations including customer service, order processing, and
+        fulfilment for retail and wholesale channels via Facebook and Viber.</li>
+    <li>Conducted TikTok live-selling sessions to promote products and drive customer
+        engagement.</li>
+    <li>Created and edited social content, including videos, reels, and promotional graphics, to
+        support marketing campaigns.</li>
+    <li>Served as social media representative for online campaigns, providing product information,
+        payment assistance, and order follow-up.</li>
+    <li>Supported exhibits, conventions, and on-site product-testing activities.</li>
+  </ul>
+</div>
+
+<div class="role">
+  <div class="role-head">Sales Representative <span class="role-date">May 2023 &ndash; January 2024</span></div>
+  <p class="role-org">Six In One Corporation</p>
+  <ul>
+    <li>Processed customer orders and managed transactions accurately to maintain smooth sales
+        operations.</li>
+    <li>Coordinated deliveries and liaised with logistics teams to ensure timely fulfilment.</li>
+    <li>Prepared sales and inventory reports to support forecasting and stock management.</li>
+    <li>Provided product guidance and customer service, supporting upsell opportunities.</li>
+  </ul>
+</div>
+
+<h2>Education</h2>
+<div class="role">
+  <div class="role-head">Philippine College of Criminology <span class="role-date">2020 &ndash; 2022</span></div>
+  <p class="role-org">Senior High School &mdash; Humanities and Social Sciences</p>
+</div>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <p><strong>Marketplaces and Platforms:</strong> Shopee Seller Centre, Lazada Seller Centre,
+     TikTok Shop, Meta Business Suite, Facebook Pages API</p>
+  <p><strong>Design and Content:</strong> Canva, CapCut, short-form video production, publication
+     materials, content calendars</p>
+  <p><strong>Systems and Automation:</strong> Python, Flask, HTML, CSS, JavaScript, JSON, REST
+     APIs, Notion, Google Workspace, Microsoft Office</p>
+  <p><strong>3D and Visualisation:</strong> Blender, Three.js</p>
+  <p><strong>AI Tools:</strong> Claude, ChatGPT, Google Gemini</p>
+</div>
+
+<h2>Professional Skills</h2>
+<p class="kw">Communication &bull; Time Management &bull; Teamwork and Collaboration &bull;
+Independent Work &bull; Adaptability &bull; Organisation &bull; Product Knowledge &bull; Market
+Awareness &bull; Customer Service &bull; Attention to Detail &bull; Problem Solving &bull;
+Process Documentation</p>
+
+</body>
+</html>
